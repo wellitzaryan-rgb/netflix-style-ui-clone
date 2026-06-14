@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            
+        }
+        body{
+            background-color: black;
+        }
+
+        .nav{
+            padding: 10px;
+            margin: 0px;
+            justify-content: space-between;
+            display: flex;
+            background-color: black;
+        }
+        .nav-link{
+            display: flex;
+            gap: 15px;
+            float: left;
+        }
+        .nav-link li a{
+            list-style: none;
+            text-decoration: none;
+            color: azure;
+        }
+        .nav-link li a:hover{
+            color: grey;
+        }
+        .box{
+            
+            position: relative;
+            right: 500px;
+            top: 10px;  
+
+        }
+        .logo{
+            position: relative;
+            height: 40px;
+            width: 100px;
+            top: 0px;
+            left: 20px;
+        }
+        .box1{
+            position: relative;
+            height: 656px;
+            width: 1385px;
+            background-color: black;
+         
+        }
+        .gear5{
+            position: absolute;
+            top: 0;
+            width: 1385px;
+            height: 656px;
+            
+           
+        }
+        .box2{
+            position: relative;
+            height: 100px;
+            width: 300px;
+            top: 100px;
+            left: 70px;
+            top: 200px;
+            
+        }
+        .box2 h1{
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 70px;
+        }
+        .box2 p{
+            position: relative;
+            color: azure;
+            font-family: 'Times New Roman', Times, serif;
+            top: 40px;
+        }
+        .box2 .play{
+            height: 40px;
+            width: 150px;
+            background-color: red;
+            position: relative;
+            top: 50px;
+            border-radius: 4px;
+            
+        }
+        .box2 .play:hover{
+            background-color: #e42828;
+        }
+        .box2 .play h3{
+            color: white;
+            text-decoration: none;
+            position: relative;
+            top: 7px;
+            left: 50px;
+            
+        }
+        
+        .box2 .info{
+            height: 40px;
+            width: 150px;
+            position: relative;
+            top: 10px;
+            left: 200px;
+            background-color: grey;
+            border-radius: 4px;
+        }
+        .box2 .info:hover{
+            background-color: #746969;
+        }
+           .box2 .info h3{
+            color: whitesmoke;
+            position: relative;
+            top: 7px;
+            left: 40px;
+            }
+        .box3{
+            position: relative;
+            height: 200px;
+            width: 300px;
+            background-color: brown;
+            color: wheat;
+        }
+        .lists{
+            height: 100%;
+            width: 100%;
+            background-color: black;
+        }
+        .lists h3{
+            position: relative;
+            color: white;
+            font-size: 30px;
+            left: 50px;
+            bottom: 20px;
+        }
+         .lists .movie-list{
+            position: relative;
+            left: 50px;
+         }
+        .lists .a{
+            height: 170px;
+            width: 320px;
+            position: relative;
+            display: inline-block;
+            background-color: black;
+        }
+        .lists .a img{
+            height: 170px;
+            width: 320px;
+        }
+        .lists .t1{
+            position: relative;
+            top: 20px;
+        }
+        .lists .top-pick{
+            position: relative;
+            left: 50px;
+            top: 30px;
+            background-color: black;
+        }
+        .lists .top-pick .b {
+            height: 170px;
+            width: 320px;
+            position: relative;
+            display: inline-block;
+            background-color: rgb(0, 0, 0);
+
+        }
+        .lists .top-pick img{
+            height: 170px;
+            width: 320px;
+        }
+
+        .lists .t3{
+             position: relative;
+            top: 40px;
+        }
+        .lists .top5{
+            position: relative;
+            left: 50px;
+            top: 60px;
+            background-color: black;
+             justify-content: space-between;
+        }
+        .lists .top5 .d{
+            height: 170px;
+            width: 200px;
+            position: relative;
+            display: inline-block;
+            background-color: black;
+            left: 30px; 
+            gap: 20px;
+        }
+        .lists .top5 img{
+            height: 170px;
+            width: 200px;
+        }
+
+        .lists  .t2{
+            position: relative;
+            top: 80px;
+        }
+        .lists .top10{
+            position: relative;
+            left: 50px;
+            top: 100px;
+            background-color: black;
+        }
+        .lists .top10 .c{
+          height: 170px;
+            width: 320px;
+            position: relative;
+            display: inline-block;
+            background-color: black;
+        }
+        .lists .top10 img{
+            height: 170px;
+            width: 320px;
+            background-color: black;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <nav class="nav">
+        
+        <img src="./img/1.jpg" alt="netflix" class="logo">
+        
+        <div class="box">
+        <ul class="nav-link">
+            <li><a href="./home.html"><h3>Home</h3></a></li>
+            <li><a href="./shows.html"><h3>Shows</h3></a></li>
+            <li><a href="./movies.html"><h3>Movies</h3></a></li>
+            <li><a href="./New & Popular.html"><h3>New & Popular</h3></a></li>
+            <li><a href="./My list.html"><h3>My list</h3></a></li>
+            <li><a href="./Browse by Languages.html"><h3>Browse by Languages</h3></a></li>
+        </ul>
+        </div>
+    </nav>
+        <div class="box1">
+        <video  class="gear5" loop autoplay muted>
+              <source src="./img/Recording 2026-04-11 100234.mp4" type="video/mp4">
+              
+        </video>
+        <div class="box2">
+                <h1>Peaky Blinders</h1>
+                <p>A gangster family epic set in 1919 Birmingham, England; centered 
+                    on a gang who sew razor blades in the peaks of their caps, and 
+                    their fierce boss Tommy Shelby..</p>
+                       <div class="play">
+                       <a href="https://www.netflix.com/watch/82026723?trackId=284616272&tctx=0%2C3%2C0e5bb275-645a-420b-b344-51c279e04791%2C0e5bb275-645a-420b-b344-51c279e04791%7C%3DeyJwYWdlSWQiOiI5MWRiMTI4NS0zZTMwLTRlMGItOTFjMC05ODk2NTNkNDVhNDYvMS8vb25lLzAvMCIsImxvY2FsU2VjdGlvbklkIjoiMiJ9%2C%2C%2C%2C%2C%2CVideo%3A80107103%2CdetailsPagePlayButton"> <h3>Play</h3></a>
+                    </div>
+                       <div class="info"><h3>More info</h3></div>
+              </div>
+        </div>
+       <div class="lists">
+        <h3>New on Netflix</h3>
+        <div class="movie-list">
+            <div class="a"> 
+                    <img src="./img/movies/1.png" alt="">
+            </div>
+            <div class="a">
+                <img src="./img/movies/2 (1).png" alt="">
+            </div>
+            <div class="a">
+                <img src="./img/movies/2 (2).png" alt="">
+            </div>
+            <div class="a">
+                <img src="./img/movies/2 (3).png" alt="">
+            </div>
+        </div>
+        <h3 class="t1">Today's Top Pick</h3>
+        <div class="top-pick">
+            <div class="b">
+                <img src="./img/movies/2 (4).png" alt="">
+            </div>
+            <div class="b">
+                <img src="./img/movies/2 (5).png" alt="">
+            </div>
+            <div class="b">
+                <img src="./img/movies/2 (6).png" alt="">
+            </div>
+            <div class="b">
+                <img src="./img/movies/2 (7).png" alt="">
+            </div>
+        </div>
+        <h3 class="t3">Top 5 Movies in India</h3>
+           <div class="top5">
+            <div class="d">
+                <img src="./img/movies/3 (1).png" alt="">
+            </div>
+            <div class="d">
+                <img src="./img/movies/3 (2).png" alt="">
+            </div>
+            <div class="d">
+                <img src="./img/movies/3 (3).png" alt="">
+            </div>
+            <div class="d">
+                <img src="./img/movies/3 (4).png" alt="">
+            </div>
+            <div class="d">
+                <img src="./img/movies/3 (5).png" alt="">
+            </div>
+           </div>
+
+        <h3 class="t2">Top Pick's</h3>
+        <div class="top10">
+           <div class="c">
+            <img src="./img/movies/2 (5).png" alt="">
+           </div>
+           <div class="c">
+            <img src="./img/movies/2 (8).png" alt="">
+           </div>
+           <div class="c">
+            <img src="./img/movies/2 (9).png" alt="">
+           </div>
+           <div class="c">
+            <img src="./img/movies/2 (10).png" alt="">
+           </div>
+        </div>
+       </div>
+</body>
+</html>
